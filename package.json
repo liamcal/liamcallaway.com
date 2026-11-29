@@ -11,7 +11,7 @@
         "format": "prettier  --plugin=prettier-plugin-astro --plugin=prettier-plugin-tailwindcss --write ."
     },
     "dependencies": {
-        "@astrojs/react": "^4.3.0",
+        "@astrojs/react": "7.1.9",
         "@fontsource/inter": "^4.5.15",
         "@iconify-json/ic": "^1.2.4",
         "@iconify-json/simple-icons": "^1.2.49",
@@ -21,7 +21,7 @@
         "@types/react-dom": "^19.1.9",
         "@vercel/analytics": "^1.5.0",
         "@vercel/speed-insights": "^1.2.0",
-        "astro": "5.13.4",
+        "astro": "7.4.13",
         "astro-feather-icons": "^1.0.2",
         "astro-icon": "^1.1.5",
         "react": "^19.1.1",
